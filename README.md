@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <b>An  mobile application that helps university students organize their academic life through schedule management, grade tracking, academic doubt management, and profile management.</b>
+  <b>An Android mobile application that helps university students organize their academic life through schedule management, grade tracking, academic doubt management, and profile management.</b>
 </p>
 
 ---
