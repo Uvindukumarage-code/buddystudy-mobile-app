@@ -1,7 +1,7 @@
 #  BuddyStudy
 
 <p align="center">
-  <img src="App-promot.png" alt="BuddyStudy Logo" width="680"/>
+  <img src="App-promote.png" alt="BuddyStudy Logo" width="680"/>
 </p>
 
 <p align="center">
