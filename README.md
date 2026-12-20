@@ -12,7 +12,7 @@
 
 ##  Project Overview
 
-BuddyStudy is an Android application developed using **Kotlin** and **Android Studio** to simplify students' academic activities. The application provides an easy-to-use interface for managing study schedules, tracking grades, posting academic doubts, and maintaining personal profile information.
+BuddyStudy is an Android application developed using **Kotlin** and **Android Studio** to simplify students' academic activities. The application provides an easy-to-use  for managing study schedules, tracking grades, posting academic doubts, and maintaining personal profile information.
 
 This project was developed as a **Mobile Application Development (MAD) Mini Project**.
 
