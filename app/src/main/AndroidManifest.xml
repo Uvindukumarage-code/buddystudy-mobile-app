@@ -31,11 +31,11 @@
 
         <activity
             android:name=".ForgotPasswordActivity"
-            android:exported="true" />
+            android:exported="false" />
 
         <activity
             android:name=".OTPVerificationActivity"
-            android:exported="false" />
+            android:exported="true" />
 
         <activity
             android:name=".ResetPasswordActivity"
