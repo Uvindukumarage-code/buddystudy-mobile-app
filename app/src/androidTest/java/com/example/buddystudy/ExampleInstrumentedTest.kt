@@ -1,4 +1,4 @@
-package com.example.faed
+package com.example.buddystudy
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
